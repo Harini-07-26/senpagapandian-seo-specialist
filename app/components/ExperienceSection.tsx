@@ -4,7 +4,7 @@ const experiences = [
   {
     company: "Appstars Applications",
     role: "Senior SEO Analyst",
-    period: "2021 – 2026",
+    period: "2021 – Present",
     duration: "5 Years",
     type: "Full-time",
     location: "Chennai",
