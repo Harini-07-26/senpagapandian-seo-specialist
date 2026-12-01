@@ -1,5 +1,7 @@
 "use client";
 
+import ToolLogo from "./ToolLogo";
+
 const toolCategories = [
   {
     name: "SEO & Analytics",
@@ -71,6 +73,21 @@ const toolCategories = [
   },
 ];
 
+const primaryTools = [
+  { name: "GA4", level: "Expert", color: "#f4a823" },
+  { name: "Google Search Console", level: "Expert", color: "#f4a823" },
+  { name: "Semrush", level: "Expert", color: "#00b4d8" },
+  { name: "Ahrefs", level: "Expert", color: "#00b4d8" },
+  { name: "Screaming Frog", level: "Advanced", color: "#1a6cb8" },
+  { name: "ChatGPT", level: "Advanced", color: "#90e0ef" },
+  { name: "Google Gemini", level: "Advanced", color: "#90e0ef" },
+  { name: "Claude AI", level: "Advanced", color: "#90e0ef" },
+  { name: "Rank Math", level: "Expert", color: "#00b4d8" },
+  { name: "Schema Markup", level: "Expert", color: "#1a6cb8" },
+  { name: "Looker Studio", level: "Advanced", color: "#1a6cb8" },
+  { name: "WordPress", level: "Expert", color: "#f4a823" },
+];
+
 export default function ToolsSection() {
   return (
     <section id="tools" className="py-24 relative">
@@ -136,11 +153,17 @@ export default function ToolsSection() {
                 }}
               />
 
-              {/* Tools list */}
-              <div className="flex flex-wrap gap-1.5">
+              {/* Tools list with brand logos */}
+              <div className="flex flex-wrap gap-2">
                 {cat.tools.map((tool) => (
                   <span key={tool} className="tool-badge">
-                    {tool}
+                    <span
+                      className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0"
+                      style={{ background: "rgba(10, 15, 30, 0.65)" }}
+                    >
+                      <ToolLogo name={tool} size={14} />
+                    </span>
+                    <span>{tool}</span>
                   </span>
                 ))}
               </div>
@@ -159,38 +182,30 @@ export default function ToolsSection() {
             </h3>
           </div>
           <div className="flex flex-wrap gap-3 justify-center">
-            {[
-              { name: "GA4", level: "Expert", color: "#f4a823" },
-              { name: "Google Search Console", level: "Expert", color: "#f4a823" },
-              { name: "Semrush", level: "Expert", color: "#00b4d8" },
-              { name: "Ahrefs", level: "Expert", color: "#00b4d8" },
-              { name: "Screaming Frog", level: "Advanced", color: "#1a6cb8" },
-              { name: "ChatGPT", level: "Advanced", color: "#90e0ef" },
-              { name: "Google Gemini", level: "Advanced", color: "#90e0ef" },
-              { name: "Claude AI", level: "Advanced", color: "#90e0ef" },
-              { name: "Rank Math", level: "Expert", color: "#00b4d8" },
-              { name: "Schema Markup", level: "Expert", color: "#1a6cb8" },
-              { name: "Looker Studio", level: "Advanced", color: "#1a6cb8" },
-              { name: "WordPress", level: "Expert", color: "#f4a823" },
-            ].map((tool) => (
+            {primaryTools.map((tool) => (
               <div
                 key={tool.name}
-                className="flex items-center gap-2 px-4 py-2 rounded-full"
+                className="flex items-center gap-2.5 px-3.5 py-2 rounded-full transition-all duration-200 hover:-translate-y-0.5"
                 style={{
                   background: `${tool.color}10`,
                   border: `1px solid ${tool.color}30`,
                 }}
               >
                 <div
-                  className="w-2 h-2 rounded-full"
-                  style={{ background: tool.color }}
-                />
-                <span className="text-sm font-medium" style={{ color: "#c8d8f0" }}>
+                  className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0"
+                  style={{
+                    background: "rgba(10, 15, 30, 0.8)",
+                    border: `1px solid ${tool.color}40`,
+                  }}
+                >
+                  <ToolLogo name={tool.name} size={16} />
+                </div>
+                <span className="text-sm font-medium" style={{ color: "#e8f0ff" }}>
                   {tool.name}
                 </span>
                 <span
-                  className="text-xs"
-                  style={{ color: tool.color, opacity: 0.8 }}
+                  className="text-xs font-medium"
+                  style={{ color: tool.color, opacity: 0.9 }}
                 >
                   · {tool.level}
                 </span>

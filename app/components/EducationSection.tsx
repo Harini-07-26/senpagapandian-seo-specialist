@@ -25,20 +25,18 @@ export default function EducationSection() {
         <div className="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
           {[
             {
-              degree: "Bachelor of Engineering",
+              degree: "Master of Computer Applications",
               institution: "SNS College of Technology",
               year: "2017",
               icon: "🎓",
               color: "#00b4d8",
-              desc: "Engineering degree from one of Tamil Nadu's leading technology institutions.",
             },
             {
-              degree: "Higher Secondary Education",
+              degree: "Bachelor of Computer Applications",
               institution: "STC College of Arts and Science",
               year: "2015",
               icon: "📚",
               color: "#1a6cb8",
-              desc: "Completed higher secondary education with strong academic foundation.",
             },
           ].map((edu) => (
             <div
@@ -78,9 +76,12 @@ export default function EducationSection() {
                   >
                     {edu.institution}
                   </div>
-                  <p className="text-xs leading-relaxed" style={{ color: "#6a84a8" }}>
+                  {/* <p
+                    className="text-xs leading-relaxed"
+                    style={{ color: "#6a84a8" }}
+                  >
                     {edu.desc}
-                  </p>
+                  </p> */}
                 </div>
               </div>
             </div>

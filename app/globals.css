@@ -191,19 +191,23 @@
   }
 
   .tool-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
     background: rgba(15, 76, 129, 0.2);
     border: 1px solid rgba(26, 108, 184, 0.3);
     color: #90c8f8;
-    padding: 0.4rem 1rem;
-    border-radius: 6px;
-    font-size: 0.82rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
     font-weight: 500;
     transition: all 0.2s ease;
   }
 
   .tool-badge:hover {
-    background: rgba(26, 108, 184, 0.3);
-    border-color: rgba(26, 108, 184, 0.6);
+    background: rgba(26, 108, 184, 0.32);
+    border-color: rgba(0, 180, 216, 0.55);
+    transform: translateY(-1px);
   }
 
   .section-divider {
