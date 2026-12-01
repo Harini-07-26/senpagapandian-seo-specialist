@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 export default function Footer() {
   return (
     <footer
@@ -13,14 +15,13 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           {/* Logo / name */}
           <div className="flex items-center gap-3">
-            <div
-              className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-xs"
-              style={{
-                background: "linear-gradient(135deg, #0f4c81, #00b4d8)",
-              }}
-            >
-              SN
-            </div>
+            <Image
+              src={"/logo-icon.png"}
+              alt="Senpagapandian N"
+              width={"40"}
+              height={"40"}
+              quality={100}
+            />
             <div>
               <div
                 className="font-semibold text-sm"
